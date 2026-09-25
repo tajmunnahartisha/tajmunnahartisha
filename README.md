@@ -76,11 +76,49 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tajmunnahartisha&theme=tokyonight" />
 </p>
   
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shafikulnayem10&theme=tokyonight" />
+</p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tajmunnahartisha&theme=tokyonight" />
+</p>
 
+---
+
+
+<h2 align="center">🤝 Contributed Projects</h2>
+
+<div align="center">
+
+🔹 <b>Project Name:</b> 
+<a href="https://github.com/ishranahar/SkyFlyer-OpenGL" target="_blank">
+SkyFlyer OpenGL
+</a>  
+
+🧑‍💼 <b>Role:</b> Team Leader
+
+⚙️ <b>Contribution:</b>  
+Bird & aircraft design, sky animation, pause/restart 
+
+</div>
+
+<div align="center">
+
+🔹 <b>Project Name:</b> 
+<a href="https://github.com/tajmunnahartisha/medicore.git" target="_blank">
+Medicore
+</a>  
+
+🧑‍💼 <b>Role:</b>   Team Member
+
+⚙️ <b>Contribution:</b>  
+Patients Role 
+
+</div>
 ## 📌 Popular Repositories
 
 ⭐ **SkyFlyer**  
 ⭐ **US-Bangla Management System**  
-⭐ **Portfolio**
+⭐ **Medicore**
 
 > Check out my repositories and feel free to connect or collaborate!
